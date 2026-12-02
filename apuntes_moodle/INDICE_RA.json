@@ -1,0 +1,274 @@
+{
+  "repo": "FINANZAS-AVANZADAS-2026",
+  "curso": "[2026-2SEM] Finanzas Avanzadas",
+  "carpeta": "apuntes_moodle",
+  "total_archivos": 25,
+  "resumen_ra": {
+    "General": 5,
+    "RA1": 10,
+    "RA2": 5,
+    "RA3": 5
+  },
+  "por_ra": {
+    "General": [
+      "Bibliografía - Brealey.pdf",
+      "Bibliografía - Gitman.pdf",
+      "Bibliografía - Ross.pdf",
+      "Guía de aprendizaje - Finanzas Avanzadas.pdf",
+      "Programa - Finanzas Avanzadas.pdf"
+    ],
+    "RA1": [
+      "1. Finanzas Avanzadas - S1 - Intro a las Finanzas.pdf",
+      "Consumo - Inversión.pdf",
+      "Ejercicio frontera eficiente.xlsx",
+      "Guía de ejercicios 2 - CPA.pdf",
+      "Guía introductoria - Finanzas.pdf",
+      "Instrucciones taller frontera eficiente.pdf",
+      "Mercado financiero.pdf",
+      "Relación riesgo rentabilidad.pdf",
+      "Taller Frontera Eficiente Ing Comercial.xlsx",
+      "Teoría de mercado de capitales.pdf"
+    ],
+    "RA2": [
+      "Ejercicio práctico - Flujo de caja.pdf",
+      "Guía de análisis repaso producto - Finanzas Avanzadas.pdf",
+      "Guía Finanzas Avanzadas Ing. Comercial.pdf",
+      "Inversiones en activos reales - Incertidumbre.pdf",
+      "RA 2 - Inversión en Activos Reales.pdf"
+    ],
+    "RA3": [
+      "Ejercicio estructura de capital - Empresa ProRunner.pdf",
+      "Ejercicios de valoración - RA 3.pdf",
+      "Formulario RA 3 - Finanzas - Estructura de Capital.pdf",
+      "Guía de estudio - RA 3.pdf",
+      "Política de Dividendos.pdf"
+    ]
+  },
+  "archivos": [
+    {
+      "archivo": "Bibliografía - Brealey.pdf",
+      "ra": "General",
+      "ra_motivo": "keyword_general",
+      "modulo": "Curso",
+      "ubicacion": "Sección del curso",
+      "url_moodle": "https://www.ulagosvirtual.cl/course/view.php?id=4069",
+      "ruta_repo": "apuntes_moodle/Bibliografía - Brealey.pdf"
+    },
+    {
+      "archivo": "Bibliografía - Gitman.pdf",
+      "ra": "General",
+      "ra_motivo": "keyword_general",
+      "modulo": "Curso",
+      "ubicacion": "Sección del curso",
+      "url_moodle": "https://www.ulagosvirtual.cl/course/view.php?id=4069",
+      "ruta_repo": "apuntes_moodle/Bibliografía - Gitman.pdf"
+    },
+    {
+      "archivo": "Bibliografía - Ross.pdf",
+      "ra": "General",
+      "ra_motivo": "keyword_general",
+      "modulo": "Curso",
+      "ubicacion": "Sección del curso",
+      "url_moodle": "https://www.ulagosvirtual.cl/course/view.php?id=4069",
+      "ruta_repo": "apuntes_moodle/Bibliografía - Ross.pdf"
+    },
+    {
+      "archivo": "Guía de aprendizaje - Finanzas Avanzadas.pdf",
+      "ra": "General",
+      "ra_motivo": "keyword_general",
+      "modulo": "Curso",
+      "ubicacion": "Sección del curso",
+      "url_moodle": "https://www.ulagosvirtual.cl/course/view.php?id=4069",
+      "ruta_repo": "apuntes_moodle/Guía de aprendizaje - Finanzas Avanzadas.pdf"
+    },
+    {
+      "archivo": "Programa - Finanzas Avanzadas.pdf",
+      "ra": "General",
+      "ra_motivo": "keyword_general",
+      "modulo": "Curso",
+      "ubicacion": "Sección del curso",
+      "url_moodle": "https://www.ulagosvirtual.cl/course/view.php?id=4069",
+      "ruta_repo": "apuntes_moodle/Programa - Finanzas Avanzadas.pdf"
+    },
+    {
+      "archivo": "1. Finanzas Avanzadas - S1 - Intro a las Finanzas.pdf",
+      "ra": "RA1",
+      "ra_motivo": "keyword_tema",
+      "modulo": "Curso",
+      "ubicacion": "Sección del curso",
+      "url_moodle": "https://www.ulagosvirtual.cl/course/view.php?id=4069",
+      "ruta_repo": "apuntes_moodle/1. Finanzas Avanzadas - S1 - Intro a las Finanzas.pdf"
+    },
+    {
+      "archivo": "Consumo - Inversión.pdf",
+      "ra": "RA1",
+      "ra_motivo": "keyword_tema",
+      "modulo": "Curso",
+      "ubicacion": "Sección del curso",
+      "url_moodle": "https://www.ulagosvirtual.cl/course/view.php?id=4069",
+      "ruta_repo": "apuntes_moodle/Consumo - Inversión.pdf"
+    },
+    {
+      "archivo": "Ejercicio frontera eficiente.xlsx",
+      "ra": "RA1",
+      "ra_motivo": "keyword_tema",
+      "modulo": "Curso",
+      "ubicacion": "Sección del curso",
+      "url_moodle": "https://www.ulagosvirtual.cl/course/view.php?id=4069",
+      "ruta_repo": "apuntes_moodle/Ejercicio frontera eficiente.xlsx"
+    },
+    {
+      "archivo": "Guía de ejercicios 2 - CPA.pdf",
+      "ra": "RA1",
+      "ra_motivo": "keyword_tema",
+      "modulo": "Curso",
+      "ubicacion": "Sección del curso",
+      "url_moodle": "https://www.ulagosvirtual.cl/course/view.php?id=4069",
+      "ruta_repo": "apuntes_moodle/Guía de ejercicios 2 - CPA.pdf"
+    },
+    {
+      "archivo": "Guía introductoria - Finanzas.pdf",
+      "ra": "RA1",
+      "ra_motivo": "keyword_tema",
+      "modulo": "Curso",
+      "ubicacion": "Sección del curso",
+      "url_moodle": "https://www.ulagosvirtual.cl/course/view.php?id=4069",
+      "ruta_repo": "apuntes_moodle/Guía introductoria - Finanzas.pdf"
+    },
+    {
+      "archivo": "Instrucciones taller frontera eficiente.pdf",
+      "ra": "RA1",
+      "ra_motivo": "keyword_tema",
+      "modulo": "Curso",
+      "ubicacion": "Sección del curso",
+      "url_moodle": "https://www.ulagosvirtual.cl/course/view.php?id=4069",
+      "ruta_repo": "apuntes_moodle/Instrucciones taller frontera eficiente.pdf"
+    },
+    {
+      "archivo": "Mercado financiero.pdf",
+      "ra": "RA1",
+      "ra_motivo": "keyword_tema",
+      "modulo": "Curso",
+      "ubicacion": "Sección del curso",
+      "url_moodle": "https://www.ulagosvirtual.cl/course/view.php?id=4069",
+      "ruta_repo": "apuntes_moodle/Mercado financiero.pdf"
+    },
+    {
+      "archivo": "Relación riesgo rentabilidad.pdf",
+      "ra": "RA1",
+      "ra_motivo": "keyword_tema",
+      "modulo": "Curso",
+      "ubicacion": "Sección del curso",
+      "url_moodle": "https://www.ulagosvirtual.cl/course/view.php?id=4069",
+      "ruta_repo": "apuntes_moodle/Relación riesgo rentabilidad.pdf"
+    },
+    {
+      "archivo": "Taller Frontera Eficiente Ing Comercial.xlsx",
+      "ra": "RA1",
+      "ra_motivo": "keyword_tema",
+      "modulo": "Curso",
+      "ubicacion": "Sección del curso",
+      "url_moodle": "https://www.ulagosvirtual.cl/course/view.php?id=4069",
+      "ruta_repo": "apuntes_moodle/Taller Frontera Eficiente Ing Comercial.xlsx"
+    },
+    {
+      "archivo": "Teoría de mercado de capitales.pdf",
+      "ra": "RA1",
+      "ra_motivo": "keyword_tema",
+      "modulo": "Curso",
+      "ubicacion": "Sección del curso",
+      "url_moodle": "https://www.ulagosvirtual.cl/course/view.php?id=4069",
+      "ruta_repo": "apuntes_moodle/Teoría de mercado de capitales.pdf"
+    },
+    {
+      "archivo": "Ejercicio práctico - Flujo de caja.pdf",
+      "ra": "RA2",
+      "ra_motivo": "modulo_moodle",
+      "modulo": "Tema 2",
+      "ubicacion": "Pestaña del curso",
+      "url_moodle": "https://www.ulagosvirtual.cl/course/view.php?id=4069&section=2#tabs-tree-start",
+      "ruta_repo": "apuntes_moodle/Ejercicio práctico - Flujo de caja.pdf"
+    },
+    {
+      "archivo": "Guía de análisis repaso producto - Finanzas Avanzadas.pdf",
+      "ra": "RA2",
+      "ra_motivo": "modulo_moodle",
+      "modulo": "Tema 2",
+      "ubicacion": "Pestaña del curso",
+      "url_moodle": "https://www.ulagosvirtual.cl/course/view.php?id=4069&section=2#tabs-tree-start",
+      "ruta_repo": "apuntes_moodle/Guía de análisis repaso producto - Finanzas Avanzadas.pdf"
+    },
+    {
+      "archivo": "Guía Finanzas Avanzadas Ing. Comercial.pdf",
+      "ra": "RA2",
+      "ra_motivo": "modulo_moodle",
+      "modulo": "Tema 2",
+      "ubicacion": "Pestaña del curso",
+      "url_moodle": "https://www.ulagosvirtual.cl/course/view.php?id=4069&section=2#tabs-tree-start",
+      "ruta_repo": "apuntes_moodle/Guía Finanzas Avanzadas Ing. Comercial.pdf"
+    },
+    {
+      "archivo": "Inversiones en activos reales - Incertidumbre.pdf",
+      "ra": "RA2",
+      "ra_motivo": "modulo_moodle",
+      "modulo": "Tema 2",
+      "ubicacion": "Pestaña del curso",
+      "url_moodle": "https://www.ulagosvirtual.cl/course/view.php?id=4069&section=2#tabs-tree-start",
+      "ruta_repo": "apuntes_moodle/Inversiones en activos reales - Incertidumbre.pdf"
+    },
+    {
+      "archivo": "RA 2 - Inversión en Activos Reales.pdf",
+      "ra": "RA2",
+      "ra_motivo": "archivo_explicito",
+      "modulo": "Tema 2",
+      "ubicacion": "Pestaña del curso",
+      "url_moodle": "https://www.ulagosvirtual.cl/course/view.php?id=4069&section=2#tabs-tree-start",
+      "ruta_repo": "apuntes_moodle/RA 2 - Inversión en Activos Reales.pdf"
+    },
+    {
+      "archivo": "Ejercicio estructura de capital - Empresa ProRunner.pdf",
+      "ra": "RA3",
+      "ra_motivo": "modulo_moodle",
+      "modulo": "Tema 3",
+      "ubicacion": "Pestaña del curso",
+      "url_moodle": "https://www.ulagosvirtual.cl/course/view.php?id=4069&section=3#tabs-tree-start",
+      "ruta_repo": "apuntes_moodle/Ejercicio estructura de capital - Empresa ProRunner.pdf"
+    },
+    {
+      "archivo": "Ejercicios de valoración - RA 3.pdf",
+      "ra": "RA3",
+      "ra_motivo": "archivo_explicito",
+      "modulo": "Tema 3",
+      "ubicacion": "Pestaña del curso",
+      "url_moodle": "https://www.ulagosvirtual.cl/course/view.php?id=4069&section=3#tabs-tree-start",
+      "ruta_repo": "apuntes_moodle/Ejercicios de valoración - RA 3.pdf"
+    },
+    {
+      "archivo": "Formulario RA 3 - Finanzas - Estructura de Capital.pdf",
+      "ra": "RA3",
+      "ra_motivo": "archivo_explicito",
+      "modulo": "Tema 3",
+      "ubicacion": "Pestaña del curso",
+      "url_moodle": "https://www.ulagosvirtual.cl/course/view.php?id=4069&section=3#tabs-tree-start",
+      "ruta_repo": "apuntes_moodle/Formulario RA 3 - Finanzas - Estructura de Capital.pdf"
+    },
+    {
+      "archivo": "Guía de estudio - RA 3.pdf",
+      "ra": "RA3",
+      "ra_motivo": "archivo_explicito",
+      "modulo": "Tema 3",
+      "ubicacion": "Pestaña del curso",
+      "url_moodle": "https://www.ulagosvirtual.cl/course/view.php?id=4069&section=3#tabs-tree-start",
+      "ruta_repo": "apuntes_moodle/Guía de estudio - RA 3.pdf"
+    },
+    {
+      "archivo": "Política de Dividendos.pdf",
+      "ra": "RA3",
+      "ra_motivo": "modulo_moodle",
+      "modulo": "Tema 3",
+      "ubicacion": "Pestaña del curso",
+      "url_moodle": "https://www.ulagosvirtual.cl/course/view.php?id=4069&section=3#tabs-tree-start",
+      "ruta_repo": "apuntes_moodle/Política de Dividendos.pdf"
+    }
+  ]
+}
