@@ -2,12 +2,12 @@
   "repo": "FINANZAS-AVANZADAS-2026",
   "curso": "[2026-2SEM] Finanzas Avanzadas",
   "carpeta": "apuntes_moodle",
-  "total_archivos": 25,
+  "total_archivos": 26,
   "resumen_ra": {
     "General": 5,
     "RA1": 10,
     "RA2": 5,
-    "RA3": 5
+    "RA3": 6
   },
   "programa_ra_auto": {
     "RA1": [
@@ -77,6 +77,7 @@
     "RA3": [
       "Ejercicio estructura de capital - Empresa ProRunner.pdf",
       "Ejercicios de valoración - RA 3.pdf",
+      "Estructura de Capital - Materia.pdf",
       "Formulario RA 3 - Finanzas - Estructura de Capital.pdf",
       "Guía de estudio - RA 3.pdf",
       "Política de Dividendos.pdf"
@@ -346,6 +347,18 @@
       "titulo_detectado": "Ejercicios de valoración",
       "url_moodle": "https://www.ulagosvirtual.cl/course/view.php?id=4069&section=3#tabs-tree-start",
       "ruta_repo": "apuntes_moodle/Ejercicios de valoración - RA 3.pdf"
+    },
+    {
+      "archivo": "Estructura de Capital - Materia.pdf",
+      "ra": "RA3",
+      "ra_motivo": "modulo_moodle",
+      "modulo": "Tema 3",
+      "ubicacion": "Pestaña del curso",
+      "paginas": 55,
+      "tamano": "871 KB",
+      "titulo_detectado": "Estructura de Capital",
+      "url_moodle": "https://www.ulagosvirtual.cl/course/view.php?id=4069&section=3#tabs-tree-start",
+      "ruta_repo": "apuntes_moodle/Estructura de Capital - Materia.pdf"
     },
     {
       "archivo": "Formulario RA 3 - Finanzas - Estructura de Capital.pdf",
