@@ -2,12 +2,12 @@
   "repo": "FINANZAS-AVANZADAS-2026",
   "curso": "[2026-2SEM] Finanzas Avanzadas",
   "carpeta": "apuntes_moodle",
-  "total_archivos": 26,
+  "total_archivos": 27,
   "resumen_ra": {
     "General": 5,
     "RA1": 10,
     "RA2": 5,
-    "RA3": 6
+    "RA3": 7
   },
   "programa_ra_auto": {
     "RA1": [
@@ -75,6 +75,7 @@
       "RA 2 - Inversión en Activos Reales.pdf"
     ],
     "RA3": [
+      "Ejercicio - Estructura de Capital 2.pdf",
       "Ejercicio estructura de capital - Empresa ProRunner.pdf",
       "Ejercicios de valoración - RA 3.pdf",
       "Estructura de Capital - Materia.pdf",
@@ -323,6 +324,18 @@
       "titulo_detectado": "Inversiones en Activos",
       "url_moodle": "https://www.ulagosvirtual.cl/course/view.php?id=4069&section=2#tabs-tree-start",
       "ruta_repo": "apuntes_moodle/RA 2 - Inversión en Activos Reales.pdf"
+    },
+    {
+      "archivo": "Ejercicio - Estructura de Capital 2.pdf",
+      "ra": "RA3",
+      "ra_motivo": "modulo_moodle",
+      "modulo": "Tema 3",
+      "ubicacion": "Pestaña del curso",
+      "paginas": 1,
+      "tamano": "48 KB",
+      "titulo_detectado": "Ejercicios",
+      "url_moodle": "https://www.ulagosvirtual.cl/course/view.php?id=4069&section=3#tabs-tree-start",
+      "ruta_repo": "apuntes_moodle/Ejercicio - Estructura de Capital 2.pdf"
     },
     {
       "archivo": "Ejercicio estructura de capital - Empresa ProRunner.pdf",
