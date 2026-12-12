@@ -2,12 +2,12 @@
   "repo": "FINANZAS-AVANZADAS-2026",
   "curso": "[2026-2SEM] Finanzas Avanzadas",
   "carpeta": "apuntes_moodle",
-  "total_archivos": 27,
+  "total_archivos": 28,
   "resumen_ra": {
     "General": 5,
     "RA1": 10,
     "RA2": 5,
-    "RA3": 7
+    "RA3": 8
   },
   "programa_ra_auto": {
     "RA1": [
@@ -77,6 +77,7 @@
     "RA3": [
       "Ejercicio - Estructura de Capital 2.pdf",
       "Ejercicio estructura de capital - Empresa ProRunner.pdf",
+      "Ejercicios adicionales para estudio.pdf",
       "Ejercicios de valoración - RA 3.pdf",
       "Estructura de Capital - Materia.pdf",
       "Formulario RA 3 - Finanzas - Estructura de Capital.pdf",
@@ -348,6 +349,18 @@
       "titulo_detectado": "Guía de ejercicios – Estructura de Capital",
       "url_moodle": "https://www.ulagosvirtual.cl/course/view.php?id=4069&section=3#tabs-tree-start",
       "ruta_repo": "apuntes_moodle/Ejercicio estructura de capital - Empresa ProRunner.pdf"
+    },
+    {
+      "archivo": "Ejercicios adicionales para estudio.pdf",
+      "ra": "RA3",
+      "ra_motivo": "modulo_moodle",
+      "modulo": "Tema 3",
+      "ubicacion": "Pestaña del curso",
+      "paginas": 3,
+      "tamano": "107 KB",
+      "titulo_detectado": "Ejercicios adicionales para estudio",
+      "url_moodle": "https://www.ulagosvirtual.cl/course/view.php?id=4069&section=3#tabs-tree-start",
+      "ruta_repo": "apuntes_moodle/Ejercicios adicionales para estudio.pdf"
     },
     {
       "archivo": "Ejercicios de valoración - RA 3.pdf",
