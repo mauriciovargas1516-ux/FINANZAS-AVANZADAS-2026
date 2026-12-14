@@ -2,12 +2,12 @@
   "repo": "FINANZAS-AVANZADAS-2026",
   "curso": "[2026-2SEM] Finanzas Avanzadas",
   "carpeta": "apuntes_moodle",
-  "total_archivos": 28,
+  "total_archivos": 29,
   "resumen_ra": {
     "General": 5,
     "RA1": 10,
     "RA2": 5,
-    "RA3": 8
+    "RA3": 9
   },
   "programa_ra_auto": {
     "RA1": [
@@ -81,6 +81,7 @@
       "Ejercicios de valoración - RA 3.pdf",
       "Estructura de Capital - Materia.pdf",
       "Formulario RA 3 - Finanzas - Estructura de Capital.pdf",
+      "Formulario RA3 actualizado - Finanzas.pdf",
       "Guía de estudio - RA 3.pdf",
       "Política de Dividendos.pdf"
     ]
@@ -397,6 +398,18 @@
       "titulo_detectado": "vFormulario RA3 – Finanzas Avanzadas – Estructura de Capital",
       "url_moodle": "https://www.ulagosvirtual.cl/course/view.php?id=4069&section=3#tabs-tree-start",
       "ruta_repo": "apuntes_moodle/Formulario RA 3 - Finanzas - Estructura de Capital.pdf"
+    },
+    {
+      "archivo": "Formulario RA3 actualizado - Finanzas.pdf",
+      "ra": "RA3",
+      "ra_motivo": "archivo_explicito",
+      "modulo": "Tema 3",
+      "ubicacion": "Pestaña del curso",
+      "paginas": 1,
+      "tamano": "97 KB",
+      "titulo_detectado": "Formulario RA3 – Finanzas Avanzadas",
+      "url_moodle": "https://www.ulagosvirtual.cl/course/view.php?id=4069&section=3#tabs-tree-start",
+      "ruta_repo": "apuntes_moodle/Formulario RA3 actualizado - Finanzas.pdf"
     },
     {
       "archivo": "Guía de estudio - RA 3.pdf",
